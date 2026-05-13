@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="nome">
+        <input type="text" id="nome" placeholder="Digite seu nome"> 
+    </div>
+<div class="idade">
+    <input type="text" id="idade" placeholder="Digite sua idade"> 
+</div>
+<div class="curso">
+     <input type="text" id="curso" placeholder="Digite seu curso"> </div>
+
+     <div class="botao">
+        <button onclick="enviar()">Clicar</button>
+     </div>
+</div>
+
+
+    <script>
+        function mostrar_cidade(){
+            let idade = document.getElementById("inp_cidade").value
+
+            document.getElementById("resultado").textContent = 'sua cidade é: ${inp_cidade}'
+
+        }
+    </script>
+</body>
+</html>

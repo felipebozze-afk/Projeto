@@ -1,0 +1,54 @@
+body {
+    display: flex;               /* ativa o Flexbox */
+    justify-content: center;     /* centraliza horizontalmente */
+    align-items: center;         /* centraliza verticalmente */
+    height: 100vh;               /* altura da tela inteira */
+    margin: 0;                   /* remove margens padrão */
+  }
+   .container{
+
+   
+  background-color: rgb(0, 0, 0);
+  width: 320px;
+  min-height: 540px;
+  border: 30px;
+  border-radius: 30px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 22px;
+  box-shadow: 8px 8px;
+   }
+
+
+.nome{
+
+    border: 3px;
+    border-radius: 12px;
+}
+input{
+    border-radius: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 3vh;
+    min-width: 7vh;
+    grid-template-columns: minmax(0, 1.1fr) minmax(330px, 460px);
+}
+button{
+    .botao
+        border-radius: 15px;
+        background-color: rgb(228, 15, 164);
+        min-height: 5vh;
+        min-width: 10vh;
+        padding: 10px 20px;
+}
+.botao {
+    border-radius: 15px;
+    background-color: rgb(228, 15, 164);
+    min-height: 5vh;
+    min-width: 10vh;
+    padding: 10px 20px;
+    border: none;          /* opcional: remove a borda padrão */
+    color: white;          /* opcional: deixa o texto visível */
+    cursor: pointer;       /* opcional: muda o cursor ao passar o mouse */
+}
